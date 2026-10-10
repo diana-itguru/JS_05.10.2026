@@ -1,0 +1,122 @@
+.chars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.char-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-decoration: none;
+    color: var(--red-main);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.char-card:hover {
+    transform: translateY(-5px);
+    background-color: var(--bg-hover);
+}
+
+.char-img-wrap {
+    position: relative;
+    width: 100%;
+    height: 290px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--red-main);
+    margin-bottom: 12px;
+}
+
+.char-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Красно-черный эффект как на референсе */
+    filter: grayscale(100%) contrast(150%) brightness(85%) sepia(100%) hue-rotate(-50deg) saturate(600%);
+    transition: transform 0.3s ease;
+}
+
+.char-card:hover .char-img-wrap img {
+    transform: scale(1.04);
+}
+
+.char-status-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: var(--bg-main);
+    color: var(--red-main);
+    border: 1px solid var(--red-main);
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.char-card h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.65rem;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-bottom: 6px;
+}
+
+.char-role {
+    font-size: 0.78rem;
+    opacity: 0.85;
+    margin-bottom: 12px;
+}
+
+.dossier-specs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--red-dim);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 0.78rem;
+}
+
+.dossier-specs div strong {
+    display: block;
+    font-size: 0.68rem;
+    opacity: 0.7;
+    text-transform: uppercase;
+}
+
+.modal-bio {
+    font-size: 0.88rem;
+    margin-bottom: 18px;
+    line-height: 1.55;
+}
+
+.modal-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.modal-gallery img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--red-main);
+    filter: grayscale(100%) contrast(150%) brightness(85%) sepia(100%) hue-rotate(-50deg) saturate(600%);
+}
+
+@media (max-width: 600px) {
+    .modal-gallery {
+        grid-template-columns: 1fr;
+    }
+    .modal-gallery img {
+        height: 180px;
+    }
+}

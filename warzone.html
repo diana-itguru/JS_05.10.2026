@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALL OF DUTY // ТАКТИЧЕСКАЯ КАРТА WARZONE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="warzone.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="top-meta">
+        <div><span class="barcode"></span> SAT-LINK // VERDANSK &amp; URZIKSTAN</div>
+        <div>СЕКТОР 06: ЗОНА ВЫСАДКИ WARZONE</div>
+        <div>GAS INBOUND <span class="barcode"></span></div>
+    </header>
+
+    <nav class="main-nav">
+        <a href="index.html"> ГЛАВНАЯ</a>
+        <a href="history.html"> ИСТОРИЯ</a>
+        <a href="characters.html"> ПЕРСОНАЖИ</a>
+        <a href="ghost.html"> ДОСЬЕ: GHOST</a>
+        <a href="weapons.html"> АРСЕНАЛ</a>
+        <a href="warzone.html" class="active"> WARZONE</a>
+        <a href="esports.html"> КИБЕРСПОРТ</a>
+        <a href="media.html"> МЕДИА</a>
+        <a href="guides.html"> ГАЙДЫ</a>
+        <a href="community.html"> СООБЩЕСТВО</a>
+    </nav>
+
+    <h1 class="hero-title">WARZONE // TACTICAL MAP</h1>
+
+    <section class="tactical-box">
+        <span class="box-label">СПУТНИКОВЫЙ РАДАР // РАЗВЕДКА ТОЧЕК ИНТЕРЕСА (POI)</span>
+        <p class="briefing-text" style="margin-bottom: 0;">
+            Оперативная зона рассчитана на <strong>150 бойцов</strong>, сражающихся за выживание внутри
+            сужающегося кольца смертоносного газа. Наведите курсор на красные тактические маяки на карте
+            ниже, чтобы изучить плотность лута и уровень угрозы в ключевых секторах высадки.
+        </p>
+    </section>
+
+    <div class="tactical-map-wrapper">
+        <img src="img/warzone-map.png" alt="Тактическая карта Warzone" class="tactical-map-img">
+        <div class="radar-grid-overlay"></div>
+
+        <div class="map-pin" style="top: 22%; left: 26%;">
+            <div class="pin-dot">B2</div>
+            <div class="pin-tooltip">
+                <strong>СЕКТОР: GORA DAM</strong>
+                Угроза: СРЕДНЯЯ<br>
+                Лут: Снайперские позиции и ящики снабжения на вершине.
+            </div>
+        </div>
+
+        <div class="map-pin" style="top: 40%; left: 22%;">
+            <div class="pin-dot">B4</div>
+            <div class="pin-tooltip">
+                <strong>СЕКТОР: AIRPORT</strong>
+                Угроза: ВЫСОКАЯ<br>
+                Лут: Диспетчерская вышка, ангары и быстрый выход к транспорту.
+            </div>
+        </div>
+
+        <div class="map-pin" style="top: 52%; left: 38%;">
+            <div class="pin-dot">D5</div>
+            <div class="pin-tooltip">
+                <strong>СЕКТОР: ATLAS SUPERSTORE</strong>
+                Угроза: КРИТИЧЕСКАЯ<br>
+                Лут: Самая горячая точка карты. Максимум денег и редкого оружия.
+            </div>
+        </div>
+
+        <div class="map-pin" style="top: 56%; left: 64%;">
+            <div class="pin-dot">F5</div>
+            <div class="pin-tooltip">
+                <strong>СЕКТОР: VERDANSK STADIUM</strong>
+                Угроза: ВЫСОКАЯ<br>
+                Лут: Многоуровневые трибуны, закрытые комнаты и вертолетная площадка.
+            </div>
+        </div>
+
+        <div class="map-pin" style="top: 78%; left: 80%;">
+            <div class="pin-dot">H8</div>
+            <div class="pin-tooltip">
+                <strong>СЕКТОР: ZORDAYA PRISON</strong>
+                Угроза: СРЕДНЯЯ<br>
+                Лут: Крепость у побережья с подземными уровнями и башнями.
+            </div>
+        </div>
+    </div>
+
+    <section class="tactical-box">
+        <span class="box-label">СВОДКА ПО ЗОНАМ ВЫСАДКИ (DROP ZONES)</span>
+        <div class="poi-grid">
+
+            <article class="poi-card">
+                <div class="poi-header">
+                    <h4>ATLAS SUPERSTORE</h4>
+                    <span class="threat-high">УГРОЗА: МАКС</span>
+                </div>
+                <p style="font-size: 0.8rem; opacity: 0.9;">
+                    Огромный складской комплекс в центре карты. Сюда высаживаются самые агрессивные отряды,
+                    чтобы за первые 60 секунд собрать деньги на комплект снаряжения.
+                </p>
+            </article>
+
+            <article class="poi-card">
+                <div class="poi-header">
+                    <h4>DOWNTOWN // ЦЕНТР</h4>
+                    <span class="threat-high">УГРОЗА: ВЫСОКАЯ</span>
+                </div>
+                <p style="font-size: 0.8rem; opacity: 0.9;">
+                    Плотская городская застройка с небоскребами. Идеальный сектор для снайперов и затяжных
+                    позиционных перестрелок на крышах зданий.
+                </p>
+            </article>
+
+            <article class="poi-card">
+                <div class="poi-header">
+                    <h4>MILITARY BASE</h4>
+                    <span class="threat-med">УГРОЗА: СРЕДНЯЯ</span>
+                </div>
+                <p style="font-size: 0.8rem; opacity: 0.9;">
+                    Северная военная база с казармами, ангарами и радиовышками. Отличный выбор для спокойного
+                    старта отряда и выполнения контрактов на разведку.
+                </p>
+            </article>
+
+            <article class="poi-card">
+                <div class="poi-header">
+                    <h4>ZORDAYA PRISON</h4>
+                    <span class="threat-med">УГРОЗА: СРЕДНЯЯ</span>
+                </div>
+                <p style="font-size: 0.8rem; opacity: 0.9;">
+                    Изолированная крепость на юго-востоке. Удобно оборонять периметр, но при сужении круга
+                    придется быстро искать транспорт для выхода на открытую местность.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <div class="motto-bar">
+        <div>WIN THE GULAG</div>
+        <div>// SECURE THE LOADOUT //</div>
+        <div>SURVIVE THE GAS</div>
+    </div>
+
+    <section class="tactical-box">
+        <span class="box-label">ПРОТОКОЛ ВЫЖИВАНИЯ // ОСНОВНЫЕ МЕХАНИКИ</span>
+        <div class="gunsmith-grid">
+
+            <div class="slot-card">
+                <span class="box-label">ШАНС №2 // 1V1</span>
+                <h4>ДУЭЛЬ В ГУЛАГЕ</h4>
+                <p>После первой гибели боец попадает в тюремный блок. Победитель короткой дуэли 1 на 1 со случайным оружием немедленно возвращается в бой.</p>
+            </div>
+
+            <div class="slot-card">
+                <span class="box-label">СНАБЖЕНИЕ</span>
+                <h4>LOADOUT DROP</h4>
+                <p>Заказ тактического ящика на станции покупок позволяет забрать заранее собранное оружие с 5 модулями и боевые перки из личного арсенала.</p>
+            </div>
+
+            <div class="slot-card">
+                <span class="box-label">ЗАДАНИЯ НА КАРТЕ</span>
+                <h4>КОНТРАКТЫ</h4>
+                <p>Планшеты «Охота за головами», «Разведка» и «Падальщик» приносят отряду крупную сумму наличных, броню и информацию о следующем сужении круга.</p>
+            </div>
+
+            <div class="slot-card">
+                <span class="box-label">ЭВАКУАЦИЯ ОТРЯДА</span>
+                <h4>СТАНЦИИ ПОКУПОК</h4>
+                <p>В терминалах можно выкупить павших товарищей обратно в строй, приобрести противогаз, бронепластины или вызвать удар БПЛА.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div>OFFICIAL USE ONLY // УЧЕБНЫЙ ПРОЕКТ ПО HTML &amp; CSS</div>
+        <div>CALL OF DUTY FAN ARCHIVE</div>
+        <div>[ СЕКТОР 06 ЗАГРУЖЕН ]</div>
+    </footer>
+
+</div>
+
+</body>
+</html>

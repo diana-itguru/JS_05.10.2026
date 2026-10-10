@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALL OF DUTY // АРСЕНАЛ И КАСТОМИЗАЦИЯ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="weapons.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="top-meta">
+        <div><span class="barcode"></span> ARMORY-SYS // GUNSMITH v2.4</div>
+        <div>СЕКТОР 05: ВООРУЖЕНИЕ И МОДИФИКАЦИИ</div>
+        <div>LOADOUT READY <span class="barcode"></span></div>
+    </header>
+
+    <nav class="main-nav">
+        <a href="index.html"> ГЛАВНАЯ</a>
+        <a href="history.html"> ИСТОРИЯ</a>
+        <a href="characters.html"> ПЕРСОНАЖИ</a>
+        <a href="ghost.html"> ДОСЬЕ: GHOST</a>
+        <a href="weapons.html" class="active"> АРСЕНАЛ</a>
+        <a href="warzone.html"> WARZONE</a>
+        <a href="esports.html"> КИБЕРСПОРТ</a>
+        <a href="media.html"> МЕДИА</a>
+        <a href="guides.html"> ГАЙДЫ</a>
+        <a href="community.html"> СООБЩЕСТВО</a>
+    </nav>
+
+    <h1 class="hero-title">ARMORY // GUNSMITH</h1>
+
+    <section class="tactical-box">
+        <span class="box-label">ОРУЖЕЙНАЯ ТЕРМИНАЛА // ОБЗОР СНАРЯЖЕНИЯ</span>
+        <p class="briefing-text">
+            В арсенале <strong>Call of Duty</strong> представлены десятки образцов стрелкового вооружения —
+            от классических штурмовых винтовок до крупнокалиберных снайперских комплексов. Система
+            <strong>Gunsmith</strong> позволяет адаптировать каждый ствол под стиль игры: собрать легкий
+            карабин для ближнего боя или тяжелую винтовку с глушителем для скрытных операций.
+        </p>
+
+        <div class="weapon-filter-bar" style="margin-bottom: 0;">
+            <a href="#assault-rifles" class="link-badge">01. ШТУРМОВЫЕ ВИНТОВКИ</a>
+            <a href="#smg-snipers" class="link-badge">02. ПП И СНАЙПЕРСКИЕ</a>
+            <a href="#gunsmith-system" class="link-badge">03. СИСТЕМА GUNSMITH</a>
+        </div>
+    </section>
+
+    <h2 id="assault-rifles" style="font-family: 'Oswald', sans-serif; font-size: 2rem; margin: 25px 0 15px; border-bottom: 1px solid var(--red-main); padding-bottom: 6px;">
+        // 01. ШТУРМОВЫЕ ВИНТОВКИ (ASSAULT RIFLES)
+    </h2>
+
+    <section class="weapons-grid">
+
+        <article class="tactical-box weapon-card" style="margin-bottom: 0;">
+            <div>
+                <div class="weapon-img-box">
+                    <img src="img/weapons/weapon-m4.png" alt="M4A1">
+                    <span class="weapon-caliber">КАЛИБР: 5.56x45 ММ</span>
+                </div>
+                <span class="box-label">ШТУРМОВАЯ ВИНТОВКА</span>
+                <h3>M4A1 // ТАКТИЧЕСКИЙ СТАНДАРТ</h3>
+                <p class="weapon-desc">
+                    Универсальный карабин спецподразделений NATO и Task Force 141. Отличается контролируемой
+                    отдачей, высокой скорострельностью и огромным выбором модулей под любую дистанцию.
+                </p>
+            </div>
+            <div class="stat-bars">
+                <div class="bar-row">
+                    <span class="bar-label">УРОН</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 72%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">ТОЧНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">МОБИЛЬНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 76%;"></div></div>
+                </div>
+            </div>
+        </article>
+
+        <article class="tactical-box weapon-card" style="margin-bottom: 0;">
+            <div>
+                <div class="weapon-img-box">
+                    <img src="img/weapons/weapons-ak.png" alt="AK-47 Kastov 762">
+                    <span class="weapon-caliber">КАЛИБР: 7.62x39 ММ</span>
+                </div>
+                <span class="box-label">ШТУРМОВАЯ ВИНТОВКА</span>
+                <h3>AK-47 / KASTOV-762</h3>
+                <p class="weapon-desc">
+                    Тяжелая штурмовая винтовка с высоким останавливающим действием. Требует навыка контроля
+                    вертикальной отдачи, но наносит сокрушительный урон на средней дистанции.
+                </p>
+            </div>
+            <div class="stat-bars">
+                <div class="bar-row">
+                    <span class="bar-label">УРОН</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 88%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">ТОЧНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 65%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">МОБИЛЬНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 68%;"></div></div>
+                </div>
+            </div>
+        </article>
+
+        <article class="tactical-box weapon-card" style="margin-bottom: 0;">
+            <div>
+                <div class="weapon-img-box">
+                    <img src="img/weapons/weapon-acr.png" alt="ACR MCW">
+                    <span class="weapon-caliber">КАЛИБР: 5.56 / 6.8 ММ</span>
+                </div>
+                <span class="box-label">МОДУЛЬНАЯ ВИНТОВКА</span>
+                <h3>ACR 6.8 / MCW</h3>
+                <p class="weapon-desc">
+                    Легендарная винтовка из Modern Warfare 2, известная лазерной точностью. Минимальный разброс
+                    делает её фаворитом для стрельбы на дальние дистанции без потери темпа.
+                </p>
+            </div>
+            <div class="stat-bars">
+                <div class="bar-row">
+                    <span class="bar-label">УРОН</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 70%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">ТОЧНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 92%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">МОБИЛЬНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 78%;"></div></div>
+                </div>
+            </div>
+        </article>
+
+    </section>
+
+    <h2 id="smg-snipers" style="font-family: 'Oswald', sans-serif; font-size: 2rem; margin: 25px 0 15px; border-bottom: 1px solid var(--red-main); padding-bottom: 6px;">
+        // 02. БЛИЖНИЙ БОЙ И СНАЙПЕРСКИЕ КОМПЛЕКСЫ
+    </h2>
+
+    <section class="weapons-grid">
+
+        <article class="tactical-box weapon-card" style="margin-bottom: 0;">
+            <div>
+                <div class="weapon-img-box">
+                    <img src="img/weapons/weapon-mp5.png" alt="MP5 Lachmann Sub">
+                    <span class="weapon-caliber">КАЛИБР: 9x19 ММ</span>
+                </div>
+                <span class="box-label">ПИСТОЛЕТ-ПУЛЕМЕТ</span>
+                <h3>MP5 / LACHMANN SUB</h3>
+                <p class="weapon-desc">
+                    Компактный пистолет-пулемет для зачистки помещений. Высочайшая мобильность и скорость
+                    вскидывания прицела позволяют доминировать в ближних столкновениях.
+                </p>
+            </div>
+            <div class="stat-bars">
+                <div class="bar-row">
+                    <span class="bar-label">УРОН</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 66%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">ТОЧНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 74%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">МОБИЛЬНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 95%;"></div></div>
+                </div>
+            </div>
+        </article>
+
+        <article class="tactical-box weapon-card" style="margin-bottom: 0;">
+            <div>
+                <div class="weapon-img-box">
+                    <img src="img/weapons/weapon-intervention.png" alt="Intervention Sniper">
+                    <span class="weapon-caliber">КАЛИБР: .408 CHEYTAC</span>
+                </div>
+                <span class="box-label">СНАЙПЕРСКАЯ ВИНТОВКА</span>
+                <h3>CHEYTAC M200 INTERVENTION</h3>
+                <p class="weapon-desc">
+                    Культовая болтовая винтовка с продольно-скользящим затвором. Гарантирует нейтрализацию цели
+                    с одного точного выстрела в верхнюю часть корпуса на сверхдальних дистанциях.
+                </p>
+            </div>
+            <div class="stat-bars">
+                <div class="bar-row">
+                    <span class="bar-label">УРОН</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 98%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">ТОЧНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 94%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">МОБИЛЬНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 42%;"></div></div>
+                </div>
+            </div>
+        </article>
+
+        <article class="tactical-box weapon-card" style="margin-bottom: 0;">
+            <div>
+                <div class="weapon-img-box">
+                    <img src="img/weapons/weapon-deagle.png" alt="Desert Eagle">
+                    <span class="weapon-caliber">КАЛИБР: .50 ACTION EXPRESS</span>
+                </div>
+                <span class="box-label">ДОПОЛНИТЕЛЬНОЕ // ПИСТОЛЕТ</span>
+                <h3>.50 GS (DESERT EAGLE)</h3>
+                <p class="weapon-desc">
+                    Тяжелый полуавтоматический пистолет крупного калибра. Используется оперативниками как
+                    резервное оружие последней надежды с огромной пробивной мощностью.
+                </p>
+            </div>
+            <div class="stat-bars">
+                <div class="bar-row">
+                    <span class="bar-label">УРОН</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 85%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">ТОЧНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 60%;"></div></div>
+                </div>
+                <div class="bar-row">
+                    <span class="bar-label">МОБИЛЬНОСТЬ</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 90%;"></div></div>
+                </div>
+            </div>
+        </article>
+
+    </section>
+
+    <div class="motto-bar">
+        <div>5 ATTACHMENT SLOTS</div>
+        <div>// GUNSMITH CUSTOMIZATION //</div>
+        <div>TACTICAL ADVANTAGE</div>
+    </div>
+
+    <section id="gunsmith-system" class="tactical-box">
+        <span class="box-label">МОДУЛЬНАЯ АРХИТЕКТУРА // 5 КЛЮЧЕВЫХ СЛОТОВ</span>
+        <p class="briefing-text" style="margin-bottom: 10px;">
+            Стандартная тактическая сборка ограничена <strong>5 активными модулями</strong>. Балансируйте
+            между скоростью прицеливания (ADS) и контролем отдачи:
+        </p>
+
+        <div class="gunsmith-grid">
+            <div class="slot-card">
+                <span class="box-label">СЛОТ 01 // ДУЛО</span>
+                <h4>ГЛУШИТЕЛИ И ДТК</h4>
+                <p>Глушители скрывают стрелка на мини-карте и увеличивают скорость пули; компенсаторы гасят отдачу.</p>
+            </div>
+
+            <div class="slot-card">
+                <span class="box-label">СЛОТ 02 // СТВОЛ</span>
+                <h4>УДЛИНЕННЫЕ СТВОЛЫ</h4>
+                <p>Повышают эффективную дальность поражения и баллистику, но немного снижают скорость передвижения.</p>
+            </div>
+
+            <div class="slot-card">
+                <span class="box-label">СЛОТ 03 // ОПТИКА</span>
+                <h4>КОЛЛИМАТОРЫ И ПРИЦЕЛЫ</h4>
+                <p>От открытых голографических прицелов для CQB до кратной оптики для контроля открытых секторов.</p>
+            </div>
+
+            <div class="slot-card">
+                <span class="box-label">СЛОТ 04 // ПОДСТВОЛЬНИК</span>
+                <h4>ТАКТИЧЕСКИЕ РУКОЯТКИ</h4>
+                <p>Стабилизируют ствол при затяжных очередях и ускоряют переход из бега в режим прицеливания.</p>
+            </div>
+
+            <div class="slot-card">
+                <span class="box-label">СЛОТ 05 // БОЕПРИПАСЫ</span>
+                <h4>МАГАЗИНЫ И ПАТРОНЫ</h4>
+                <p>Увеличенные магазины на 45–60 патронов необходимы для боев против целых отрядов в Warzone.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div>OFFICIAL USE ONLY // УЧЕБНЫЙ ПРОЕКТ ПО HTML &amp; CSS</div>
+        <div>CALL OF DUTY FAN ARCHIVE</div>
+        <div>[ СЕКТОР 05 ЗАГРУЖЕН ]</div>
+    </footer>
+
+</div>
+
+</body>
+</html>

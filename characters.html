@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALL OF DUTY // БАЗА ПЕРСОНАЖЕЙ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="characters.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="top-meta">
+        <div><span class="barcode"></span> PERSONNEL-DB // TF-141 &amp; CIA</div>
+        <div>СЕКТОР 03: ЛИЧНЫЕ ДЕЛА ОПЕРАТИВНИКОВ</div>
+        <div>EYES ONLY <span class="barcode"></span></div>
+    </header>
+
+    <nav class="main-nav">
+        <a href="index.html"> ГЛАВНАЯ</a>
+        <a href="history.html"> ИСТОРИЯ</a>
+        <a href="characters.html" class="active"> ПЕРСОНАЖИ</a>
+        <a href="ghost.html"> ДОСЬЕ: GHOST</a>
+        <a href="weapons.html"> АРСЕНАЛ</a>
+        <a href="warzone.html"> WARZONE</a>
+        <a href="esports.html"> КИБЕРСПОРТ</a>
+        <a href="media.html"> МЕДИА</a>
+        <a href="guides.html"> ГАЙДЫ</a>
+        <a href="community.html"> СООБЩЕСТВО</a>
+    </nav>
+
+    <h1 class="hero-title">OPERATORS // DOSSIERS</h1>
+
+    <section class="tactical-box">
+        <span class="box-label">ИНСТРУКЦИЯ // ТЕРМИНАЛ ЛИЧНОГО СОСТАВА</span>
+        <p class="briefing-text" style="margin-bottom: 0;">
+            В базе зарегистрированы ключевые оперативники и цели высокого приоритета вселенных
+            <strong>Modern Warfare</strong> и <strong>Black Ops</strong>. Нажмите на карточку любого бойца,
+            чтобы открыть засекреченное досье с характеристиками и архивными фотоматериалами.
+        </p>
+    </section>
+
+    <section class="chars-grid">
+
+        <a href="#modal-ghost" class="tactical-box char-card">
+            <div>
+                <div class="char-img-wrap">
+                    <span class="char-status-badge">АКТИВЕН</span>
+                    <img src="img/characters/Simon/ghost-main.png" alt="Simon Ghost Riley">
+                </div>
+                <h3>SIMON "GHOST" RILEY</h3>
+                <p class="char-role">ЛЕЙТЕНАНТ // TASK FORCE 141 (SAS)</p>
+            </div>
+            <div class="card-footer">
+                <span>ID: SAS-0141</span>
+                <span>ОТКРЫТЬ ДОСЬЕ -></span>
+            </div>
+        </a>
+
+        <a href="#modal-price" class="tactical-box char-card">
+            <div>
+                <div class="char-img-wrap">
+                    <span class="char-status-badge">КОМАНДИР</span>
+                    <img src="img/characters/Price/price-main.png" alt="Captain John Price">
+                </div>
+                <h3>CAPTAIN JOHN PRICE</h3>
+                <p class="char-role">КАПИТАН // ЛИДЕР TASK FORCE 141</p>
+            </div>
+            <div class="card-footer">
+                <span>ID: BRAVO-06</span>
+                <span>ОТКРЫТЬ ДОСЬЕ -></span>
+            </div>
+        </a>
+
+        <a href="#modal-soap" class="tactical-box char-card">
+            <div>
+                <div class="char-img-wrap">
+                    <span class="char-status-badge">ОПЕРАТИВНИК</span>
+                    <img src="img/characters/Soap/soap-main.png" alt="John Soap MacTavish">
+                </div>
+                <h3>JOHN "SOAP" MACTAVISH</h3>
+                <p class="char-role">СЕРЖАНТ // ПОДРЫВНИК И СНАЙПЕР</p>
+            </div>
+            <div class="card-footer">
+                <span>ID: TF-141-02</span>
+                <span>ОТКРЫТЬ ДОСЬЕ -></span>
+            </div>
+        </a>
+
+        <a href="#modal-gaz" class="tactical-box char-card">
+            <div>
+                <div class="char-img-wrap">
+                    <span class="char-status-badge">АКТИВЕН</span>
+                    <img src="img/characters/Gaz/gaz-main.png" alt="Kyle Gaz Garrick">
+                </div>
+                <h3>KYLE "GAZ" GARRICK</h3>
+                <p class="char-role">СЕРЖАНТ // ШТУРМОВОЙ СПЕЦИАЛИСТ</p>
+            </div>
+            <div class="card-footer">
+                <span>ID: SAS-022</span>
+                <span>ОТКРЫТЬ ДОСЬЕ -></span>
+            </div>
+        </a>
+
+        <a href="#modal-mason" class="tactical-box char-card">
+            <div>
+                <div class="char-img-wrap">
+                    <span class="char-status-badge">АРХИВ ЦРУ</span>
+                    <img src="img/characters/Alex/mason-main.png" alt="Alex Mason">
+                </div>
+                <h3>ALEX MASON</h3>
+                <p class="char-role">КАПИТАН // ЦРУ (SOG / BLACK OPS)</p>
+            </div>
+            <div class="card-footer">
+                <span>ID: CIA-1968</span>
+                <span>ОТКРЫТЬ ДОСЬЕ -></span>
+            </div>
+        </a>
+
+        <a href="#modal-makarov" class="tactical-box char-card">
+            <div>
+                <div class="char-img-wrap">
+                    <span class="char-status-badge">ЦЕЛЬ №1</span>
+                    <img src="img/characters/Makarov/makarov-main.png" alt="Vladimir Makarov">
+                </div>
+                <h3>VLADIMIR MAKAROV</h3>
+                <p class="char-role">ЛИДЕР «КОННИ» // ОСОБО ОПАСЕН</p>
+            </div>
+            <div class="card-footer">
+                <span>ID: HVT-001</span>
+                <span>ОТКРЫТЬ ДОСЬЕ -></span>
+            </div>
+        </a>
+
+    </section>
+
+    <div id="modal-ghost" class="modal-overlay">
+        <a href="#close" class="modal-backdrop-close"></a>
+        <div class="modal-window">
+            <div class="modal-top">
+                <div>
+                    <span class="box-label">ДОСЬЕ // SAS-0141</span>
+                    <h2>SIMON "GHOST" RILEY</h2>
+                </div>
+                <a href="#close" class="modal-close-btn">[X] ЗАКРЫТЬ</a>
+            </div>
+
+            <div class="dossier-specs">
+                <div><strong>ПОЗЫВНОЙ</strong>GHOST (ПРИЗРАК)</div>
+                <div><strong>ПОДРАЗДЕЛЕНИЕ</strong>SAS / TASK FORCE 141</div>
+                <div><strong>СПЕЦИАЛИЗАЦИЯ</strong>СКРЫТНОЕ ПРОНИКНОВЕНИЕ</div>
+                <div><strong>СТАТУС</strong>АКТИВЕН</div>
+            </div>
+
+            <p class="modal-bio">
+                Элитный оперативник британской Специальной авиадесантной службы (SAS). Известен своей
+                непоколебимой дисциплиной, тактической точностью и привычкой скрывать личность под балаклавой
+                с изображением черепа. Пережил тяжелейшее предательство в прошлом, после чего стал одним из
+                самых грозных бойцов группы Прайса.
+            </p>
+
+            <div style="margin-bottom: 15px;">
+                <a href="ghost.html" class="btn-tactical">ОТКРЫТЬ ПОЛНУЮ БИОГРАФИЮ ПО КОМИКСАМ -></a>
+            </div>
+
+            <span class="box-label">АРХИВНЫЕ ФОТОМАТЕРИАЛЫ</span>
+            <div class="modal-gallery">
+                <img src="img/characters/Simon/ghost-1.png" alt="Ghost фото 1">
+                <img src="img/characters/Simon/ghost-2.png" alt="Ghost фото 2">
+                <img src="img/characters/Simon/ghost-3.png" alt="Ghost фото 3">
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-price" class="modal-overlay">
+        <a href="#close" class="modal-backdrop-close"></a>
+        <div class="modal-window">
+            <div class="modal-top">
+                <div>
+                    <span class="box-label">ДОСЬЕ // BRAVO-06</span>
+                    <h2>CAPTAIN JOHN PRICE</h2>
+                </div>
+                <a href="#close" class="modal-close-btn">[X] ЗАКРЫТЬ</a>
+            </div>
+
+            <div class="dossier-specs">
+                <div><strong>ПОЗЫВНОЙ</strong>BRAVO SIX</div>
+                <div><strong>ПОДРАЗДЕЛЕНИЕ</strong>SAS / TASK FORCE 141</div>
+                <div><strong>СПЕЦИАЛИЗАЦИЯ</strong>КОМАНДОВАНИЕ И РАЗВЕДКА</div>
+                <div><strong>СТАТУС</strong>АКТИВЕН</div>
+            </div>
+
+            <p class="modal-bio">
+                Легендарный офицер британского спецназа и бессменный командир отряда Task Force 141.
+                Мастер нетрадиционных методов ведения войны, готовый пойти на любые риски ради защиты
+                своей команды и предотвращения глобальных катастроф. Знаменит своей панамой, усами и сигарой.
+            </p>
+
+            <span class="box-label">АРХИВНЫЕ ФОТОМАТЕРИАЛЫ</span>
+            <div class="modal-gallery">
+                <img src="img/characters/Price/price-1.png" alt="Price фото 1">
+                <img src="img/characters/Price/price-2.png" alt="Price фото 2">
+                <img src="img/characters/Price/price-3.png" alt="Price фото 3">
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-soap" class="modal-overlay">
+        <a href="#close" class="modal-backdrop-close"></a>
+        <div class="modal-window">
+            <div class="modal-top">
+                <div>
+                    <span class="box-label">ДОСЬЕ // TF-141-02</span>
+                    <h2>JOHN "SOAP" MACTAVISH</h2>
+                </div>
+                <a href="#close" class="modal-close-btn">[X] ЗАКРЫТЬ</a>
+            </div>
+
+            <div class="dossier-specs">
+                <div><strong>ПОЗЫВНОЙ</strong>SOAP (СОУП)</div>
+                <div><strong>ПОДРАЗДЕЛЕНИЕ</strong>SAS / TASK FORCE 141</div>
+                <div><strong>СПЕЦИАЛИЗАЦИЯ</strong>ВЗРЫВОТЕХНИКА И СНАЙПИНГ</div>
+                <div><strong>СТАТУС</strong>ЛЕГЕНДА ОТРЯДА</div>
+            </div>
+
+            <p class="modal-bio">
+                Шотландский оперативник, ставший самым молодым бойцом, прошедшим отбор в 22-й полк SAS.
+                Ближайший напарник Гоуста и ученик капитана Прайса. Отличается острым чувством юмора,
+                стремительностью в ближнем бою и мастерским обращением со взрывчаткой.
+            </p>
+
+            <span class="box-label">АРХИВНЫЕ ФОТОМАТЕРИАЛЫ</span>
+            <div class="modal-gallery">
+                <img src="img/characters/Soap/soap-1.png" alt="Soap фото 1">
+                <img src="img/characters/Soap/soap-2.png" alt="Soap фото 2">
+                <img src="img/characters/Soap/soap-3.png" alt="Soap фото 3">
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-gaz" class="modal-overlay">
+        <a href="#close" class="modal-backdrop-close"></a>
+        <div class="modal-window">
+            <div class="modal-top">
+                <div>
+                    <span class="box-label">ДОСЬЕ // SAS-022</span>
+                    <h2>KYLE "GAZ" GARRICK</h2>
+                </div>
+                <a href="#close" class="modal-close-btn">[X] ЗАКРЫТЬ</a>
+            </div>
+
+            <div class="dossier-specs">
+                <div><strong>ПОЗЫВНОЙ</strong>GAZ (ГАС)</div>
+                <div><strong>ПОДРАЗДЕЛЕНИЕ</strong>SAS / TASK FORCE 141</div>
+                <div><strong>СПЕЦИАЛИЗАЦИЯ</strong>БОЙ В ГОРОДСКИХ УСЛОВИЯХ</div>
+                <div><strong>СТАТУС</strong>АКТИВЕН</div>
+            </div>
+
+            <p class="modal-bio">
+                Бывший офицер полиции Лондона, перешедший в ряды SAS после теракта на Пикадилли.
+                Зарекомендовал себя как хладнокровный и надежный штурмовик в ночных рейдах под началом
+                капитана Прайса, после чего получил приглашение в состав Task Force 141.
+            </p>
+
+            <span class="box-label">АРХИВНЫЕ ФОТОМАТЕРИАЛЫ</span>
+            <div class="modal-gallery">
+                <img src="img/characters/Gaz/gaz-1.png" alt="Gaz фото 1">
+                <img src="img/characters/Gaz/gaz-2.png" alt="Gaz фото 2">
+                <img src="img/characters/Gaz/gaz-3.png" alt="Gaz фото 3">
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-mason" class="modal-overlay">
+        <a href="#close" class="modal-backdrop-close"></a>
+        <div class="modal-window">
+            <div class="modal-top">
+                <div>
+                    <span class="box-label">ДОСЬЕ // CIA-1968</span>
+                    <h2>ALEX MASON</h2>
+                </div>
+                <a href="#close" class="modal-close-btn">[X] ЗАКРЫТЬ</a>
+            </div>
+
+            <div class="dossier-specs">
+                <div><strong>ПОЗЫВНОЙ</strong>MASON</div>
+                <div><strong>ПОДРАЗДЕЛЕНИЕ</strong>ЦРУ (SOG / BLACK OPS)</div>
+                <div><strong>СПЕЦИАЛИЗАЦИЯ</strong>ТАЙНЫЕ ОПЕРАЦИИ</div>
+                <div><strong>СТАТУС</strong>РАССЕКРЕЧЕНО</div>
+            </div>
+
+            <p class="modal-bio">
+                Ключевой протагонист подсерии Black Ops. Бывший морской пехотинец, завербованный в отдел
+                специальных операций ЦРУ во время Холодной войны. Участвовал в секретных миссиях на Кубе,
+                во Вьетнаме и в Воркуте, где подвергся психологическому программированию «числами».
+            </p>
+
+            <span class="box-label">АРХИВНЫЕ ФОТОМАТЕРИАЛЫ</span>
+            <div class="modal-gallery">
+                <img src="img/characters/Alex/mason-1.png" alt="Mason фото 1">
+                <img src="img/characters/Alex/mason-2.png" alt="Mason фото 2">
+                <img src="img/characters/Alex/mason-3.png" alt="Mason фото 3">
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-makarov" class="modal-overlay">
+        <a href="#close" class="modal-backdrop-close"></a>
+        <div class="modal-window">
+            <div class="modal-top">
+                <div>
+                    <span class="box-label">ДОСЬЕ // HVT-001</span>
+                    <h2>VLADIMIR MAKAROV</h2>
+                </div>
+                <a href="#close" class="modal-close-btn">[X] ЗАКРЫТЬ</a>
+            </div>
+
+            <div class="dossier-specs">
+                <div><strong>ПОЗЫВНОЙ</strong>KINGFISH / КОННИ-1</div>
+                <div><strong>ФРАКЦИЯ</strong>ЧВК «КОННИ» / УЛЬТРАНАЦИОНАЛИСТЫ</div>
+                <div><strong>УРОВЕНЬ УГРОЗЫ</strong>КРИТИЧЕСКИЙ</div>
+                <div><strong>СТАТУС</strong>В РОЗЫСКЕ</div>
+            </div>
+
+            <p class="modal-bio">
+                Главный антагонист серии Modern Warfare. Безжалостный тактик и идеолог, использующий
+                операции под чужим флагом для развязывания глобального военного конфликта. Личный враг
+                капитана Прайса и всего отряда Task Force 141.
+            </p>
+
+            <span class="box-label">АРХИВНЫЕ ФОТОМАТЕРИАЛЫ</span>
+            <div class="modal-gallery">
+                <img src="img/characters/Makarov/makarov-1.png" alt="Makarov фото 1">
+                <img src="img/characters/Makarov/makarov-2.png" alt="Makarov фото 2">
+                <img src="img/characters/Makarov/makarov-3.png" alt="Makarov фото 3">
+            </div>
+        </div>
+    </div>
+
+        <footer class="site-footer">
+        <div>OFFICIAL USE ONLY // УЧЕБНЫЙ ПРОЕКТ ПО HTML &amp; CSS</div>
+        <div>CALL OF DUTY FAN ARCHIVE</div>
+        <div>[ СЕКТОР 03 ЗАГРУЖЕН ]</div>
+    </footer>
+
+</div>
+
+</body>
+</html>

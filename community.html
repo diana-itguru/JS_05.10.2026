@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALL OF DUTY // СООБЩЕСТВО И РЕГИСТРАЦИЯ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="community.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="top-meta">
+        <div><span class="barcode"></span> COMMS-NET // ENCRYPTED CHANNEL</div>
+        <div>СЕКТОР 10: ВЕРБОВКА И СВЯЗЬ С ОТРЯДОМ</div>
+        <div>CHANNEL OPEN <span class="barcode"></span></div>
+    </header>
+
+    <nav class="main-nav">
+        <a href="index.html"> ГЛАВНАЯ</a>
+        <a href="history.html"> ИСТОРИЯ</a>
+        <a href="characters.html"> ПЕРСОНАЖИ</a>
+        <a href="ghost.html"> ДОСЬЕ: GHOST</a>
+        <a href="weapons.html"> АРСЕНАЛ</a>
+        <a href="warzone.html"> WARZONE</a>
+        <a href="esports.html"> КИБЕРСПОРТ</a>
+        <a href="media.html"> МЕДИА</a>
+        <a href="guides.html"> ГАЙДЫ</a>
+        <a href="community.html" class="active"> СООБЩЕСТВО</a>
+    </nav>
+
+    <h1 class="hero-title">TASK FORCE // COMMUNITY</h1>
+
+    <section class="community-layout">
+
+        <div class="tactical-box" style="margin-bottom: 0;">
+            <span class="box-label">РЕГИСТРАЦИЯ БОЙЦА // СОЗДАНИЕ ПРОФИЛЯ</span>
+            <p style="font-size: 0.8rem; opacity: 0.88; margin-bottom: 12px;">
+                Заполните анкету оперативника, чтобы получить доступ к закрытому каналу связи,
+                искать напарников для Warzone и оставлять сообщения в архиве.
+            </p>
+
+            <form action="#reg-success" class="tactical-form">
+
+                <div class="form-group">
+                    <label for="callsign">ПОЗЫВНОЙ / ACTIVISION ID *</label>
+                    <input type="text" id="callsign" class="tactical-input" placeholder="Например: GHOST_141#4829" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">ТАКТИЧЕСКИЙ EMAIL *</label>
+                    <input type="email" id="email" class="tactical-input" placeholder="soldier@taskforce141.net" required>
+                </div>
+
+                <div class="form-group">
+                    <label>ОСНОВНАЯ ПЛАТФОРМА</label>
+                    <div class="radio-row">
+                        <label class="radio-pill">
+                            <input type="radio" name="platform" value="pc" checked> PC / BATTLE.NET
+                        </label>
+                        <label class="radio-pill">
+                            <input type="radio" name="platform" value="ps"> PLAYSTATION
+                        </label>
+                        <label class="radio-pill">
+                            <input type="radio" name="platform" value="xbox"> XBOX
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="faction">ВЫБОР ПОДРАЗДЕЛЕНИЯ</label>
+                    <select id="faction" class="tactical-select">
+                        <option value="tf141">TASK FORCE 141 (SAS / ОПЕРАТИВНИКИ)</option>
+                        <option value="shadow">SHADOW COMPANY (ЧВК)</option>
+                        <option value="cia">CIA SOG (BLACK OPS)</option>
+                        <option value="korTac">KORTAC / SPECGRU</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">КОД ДОСТУПА (ПАРОЛЬ) *</label>
+                    <input type="password" id="password" class="tactical-input" placeholder="••••••••••••" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bio">СПЕЦИАЛИЗАЦИЯ И СТАТУС</label>
+                    <textarea id="bio" class="tactical-textarea" placeholder="Укажите любимый режим игры, роль в отряде (снайпер, штурмовик) и время онлайна..."></textarea>
+                </div>
+
+                <a href="#reg-success" class="btn-tactical" style="text-align: center; margin-right: 0;">
+                    ПОДТВЕРДИТЬ РЕГИСТРАЦИЮ ->
+                </a>
+
+            </form>
+        </div>
+
+        <div class="tactical-box" style="margin-bottom: 0;">
+            <span class="box-label">РАДИОЭФИР // СООБЩЕНИЯ ОПЕРАТИВНИКОВ</span>
+
+            <form action="#msg-sent" class="tactical-form" style="border-bottom: 1px solid var(--red-main); padding-bottom: 18px; margin-bottom: 18px;">
+                <div class="form-group">
+                    <label for="msg-author">ВАШ ПОЗЫВНОЙ В ЭФИРЕ</label>
+                    <input type="text" id="msg-author" class="tactical-input" placeholder="Введите ваш никнейм...">
+                </div>
+                <div class="form-group">
+                    <label for="msg-text">ТЕКСТ СООБЩЕНИЯ В ОБЩИЙ КАНАЛ</label>
+                    <textarea id="msg-text" class="tactical-textarea" placeholder="Поделитесь тактикой, сборкой оружия или мнением о серии Call of Duty..."></textarea>
+                </div>
+                <div>
+                    <a href="#msg-sent" class="btn-tactical">ОТПРАВИТЬ В ЭФИР -></a>
+                </div>
+            </form>
+
+            <div class="comments-feed">
+
+                <article class="comment-card">
+                    <div class="comment-meta">
+                        <div>
+                            <span class="author-tag">BRAVO_SIX_PRICE</span>
+                            <span class="squad-badge">TASK FORCE 141</span>
+                        </div>
+                        <span>[ СЕГОДНЯ // 14:20 ]</span>
+                    </div>
+                    <p class="comment-body">
+                        Ищу двух надежных бойцов в отряд для вечерних вылазок в Warzone. Нужен хороший
+                        микрофон, знание ротаций и умение играть на команду. Высадка обычно в районе Airport или Stadium.
+                    </p>
+                </article>
+
+                <article class="comment-card">
+                    <div class="comment-meta">
+                        <div>
+                            <span class="author-tag">MANCHESTER_GHOST</span>
+                            <span class="squad-badge">22ND SAS</span>
+                        </div>
+                        <span>[ СЕГОДНЯ // 12:45 ]</span>
+                    </div>
+                    <p class="comment-body">
+                        Комикс Modern Warfare 2: Ghost — лучшее, что случалось с лором серии. После прочтения
+                        истории про Мексику и предательство майора Вернона совсем иначе смотришь на характер Райли в играх.
+                    </p>
+                </article>
+
+                <article class="comment-card">
+                    <div class="comment-meta">
+                        <div>
+                            <span class="author-tag">VORKUTA_MASON</span>
+                            <span class="squad-badge">CIA SOG</span>
+                        </div>
+                        <span>[ ВЧЕРА // 23:10 ]</span>
+                    </div>
+                    <p class="comment-body">
+                        Попробовал настройки FOV 112 из раздела «Гайды» — контролировать отдачу на M4A1 стало
+                        в разы проще! Спасибо за годный тактический архив.
+                    </p>
+                </article>
+
+                <article class="comment-card">
+                    <div class="comment-meta">
+                        <div>
+                            <span class="author-tag">SOAP_DEMOLITION</span>
+                            <span class="squad-badge">TASK FORCE 141</span>
+                        </div>
+                        <span>[ ВЧЕРА // 19:05 ]</span>
+                    </div>
+                    <p class="comment-body">
+                        Кто смотрел последний мейджор CDL? OpTic Texas и Atlanta FaZe выдали просто сумасшедший
+                        финал в Search &amp; Destroy на последнем раунде!
+                    </p>
+                </article>
+
+            </div>
+        </div>
+
+    </section>
+
+    <div id="reg-success" class="modal-overlay">
+        <a href="#close" class="modal-backdrop-close"></a>
+        <div class="modal-window" style="max-width: 520px; text-align: center;">
+            <div class="modal-top">
+                <h2>ЗАЯВКА ПРИНЯТА // TF-141</h2>
+                <a href="#close" class="modal-close-btn">[X]</a>
+            </div>
+            <p style="font-size: 0.9rem; margin-bottom: 18px;">
+                Ваш позывной успешно внесен в тактическую базу данных сообщества <strong>Call of Duty</strong>.
+                Доступ к закрытым каналам связи активирован. Stay frosty, soldier!
+            </p>
+            <a href="#close" class="btn-tactical" style="margin-right: 0;">ВЕРНУТЬСЯ В ТЕРМИНАЛ</a>
+        </div>
+    </div>
+
+    <div id="msg-sent" class="modal-overlay">
+        <a href="#close" class="modal-backdrop-close"></a>
+        <div class="modal-window" style="max-width: 520px; text-align: center;">
+            <div class="modal-top">
+                <h2>СИГНАЛ ПЕРЕДАН В ЭФИР</h2>
+                <a href="#close" class="modal-close-btn">[X]</a>
+            </div>
+            <p style="font-size: 0.9rem; margin-bottom: 18px;">
+                Ваше сообщение прошло шифрование и отправлено на модерацию в общий канал отряда.
+            </p>
+            <a href="#close" class="btn-tactical" style="margin-right: 0;">ПРИНЯТО</a>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div>OFFICIAL USE ONLY // УЧЕБНЫЙ ПРОЕКТ ПО HTML &amp; CSS</div>
+        <div>CALL OF DUTY FAN ARCHIVE</div>
+        <div>[ ВСЕ 10 СЕКТОРОВ СИСТЕМЫ АКТИВНЫ ]</div>
+    </footer>
+
+</div>
+
+</body>
+</html>

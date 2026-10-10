@@ -1,0 +1,145 @@
+.tactical-map-wrapper {
+    position: relative;
+    width: 100%;
+    height: 680px;
+    border: 2px solid var(--red-main);
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #0b0b0b;
+    margin-bottom: 20px;
+}
+
+.tactical-map-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Красно-черный радарный фильтр */
+    filter: grayscale(100%) contrast(155%) brightness(75%) sepia(100%) hue-rotate(-50deg) saturate(600%);
+}
+
+.radar-grid-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-image:
+            linear-gradient(to right, rgba(200, 35, 35, 0.18) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(200, 35, 35, 0.18) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+}
+
+.map-pin {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    cursor: pointer;
+}
+
+.pin-dot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background-color: var(--red-main);
+    color: var(--bg-main);
+    font-weight: 700;
+    font-size: 0.72rem;
+    border: 2px solid #121212;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px var(--red-main);
+    transition: transform 0.2s;
+}
+
+.map-pin:hover .pin-dot {
+    transform: scale(1.2);
+    background-color: #121212;
+    color: var(--red-main);
+}
+
+.pin-tooltip {
+    position: absolute;
+    bottom: 38px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 210px;
+    background-color: #121212;
+    border: 1px solid var(--red-main);
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 0.75rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, bottom 0.2s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.9);
+    z-index: 20;
+}
+
+.map-pin:hover .pin-tooltip {
+    opacity: 1;
+    bottom: 42px;
+}
+
+.pin-tooltip strong {
+    display: block;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 3px;
+}
+
+.poi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-top: 15px;
+}
+
+.poi-card {
+    border: 1px solid var(--red-dim);
+    background-color: #151515;
+    padding: 16px;
+    border-radius: 10px;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.poi-card:hover {
+    border-color: var(--red-main);
+    background-color: var(--bg-hover);
+}
+
+.poi-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.poi-card h4 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.35rem;
+    text-transform: uppercase;
+}
+
+.threat-high {
+    color: var(--bg-main);
+    background-color: var(--red-main);
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.threat-med {
+    border: 1px solid var(--red-main);
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+@media (max-width: 650px) {
+    .tactical-map-wrapper {
+        height: 340px;
+    }
+}
