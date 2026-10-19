@@ -41,16 +41,24 @@
                 искать напарников для Warzone и оставлять сообщения в архиве.
             </p>
 
-            <form action="#reg-success" class="tactical-form">
+            <form id="register-form" action="#reg-success" class="tactical-form" novalidate>
 
                 <div class="form-group">
-                    <label for="callsign">ПОЗЫВНОЙ / ACTIVISION ID *</label>
-                    <input type="text" id="callsign" class="tactical-input" placeholder="Например: GHOST_141#4829" required>
+                    <label for="fio">ФИО ОПЕРАТИВНИКА *</label>
+                    <input type="text" id="fio" class="tactical-input" placeholder="Иванов Иван Иванович" required>
+                    <span id="fio-error" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">НОМЕР ТЕЛЕФОНА *</label>
+                    <input type="text" id="phone" class="tactical-input" placeholder="+996 555 123 456" required>
+                    <span id="phone-error" class="field-error"></span>
                 </div>
 
                 <div class="form-group">
                     <label for="email">ТАКТИЧЕСКИЙ EMAIL *</label>
-                    <input type="email" id="email" class="tactical-input" placeholder="soldier@taskforce141.net" required>
+                    <input type="text" id="email" class="tactical-input" placeholder="ghost@taskforce141.net" required>
+                    <span id="email-error" class="field-error"></span>
                 </div>
 
                 <div class="form-group">
@@ -78,19 +86,7 @@
                     </select>
                 </div>
 
-                <div class="form-group">
-                    <label for="password">КОД ДОСТУПА (ПАРОЛЬ) *</label>
-                    <input type="password" id="password" class="tactical-input" placeholder="••••••••••••" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="bio">СПЕЦИАЛИЗАЦИЯ И СТАТУС</label>
-                    <textarea id="bio" class="tactical-textarea" placeholder="Укажите любимый режим игры, роль в отряде (снайпер, штурмовик) и время онлайна..."></textarea>
-                </div>
-
-                <a href="#reg-success" class="btn-tactical" style="text-align: center; margin-right: 0;">
-                    ПОДТВЕРДИТЬ РЕГИСТРАЦИЮ ->
-                </a>
+                <button type="submit" class="btn-tactical" style="width: 100%; cursor: pointer; margin-right: 0;">ПОДТВЕРДИТЬ РЕГИСТРАЦИЮ -></button>
 
             </form>
         </div>
@@ -212,5 +208,6 @@
 
 </div>
 
+<script src="community.js"></script>
 </body>
 </html>

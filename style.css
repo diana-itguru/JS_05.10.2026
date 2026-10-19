@@ -377,3 +377,10 @@ body {
     margin-bottom: 2px;
     text-transform: uppercase;
 }
+
+.field-error {
+    color: #ff5555;
+    font-size: 0.72rem;
+    min-height: 15px;
+    display: block;
+}
