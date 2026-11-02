@@ -325,6 +325,153 @@ body {
     box-shadow: 0 0 30px rgba(200, 35, 35, 0.25);
 }
 
+/* ============================================================
+   АНИМАЦИИ // KEYFRAMES — тактические цели
+   ============================================================ */
+
+/* Появление цели (спавн) */
+@keyframes targetSpawn {
+    0% {
+        opacity: 0;
+        transform: scale(0) translate(-50%, -50%);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translate(-50%, -50%);
+    }
+}
+
+/* Эффект попадания (вспышка + сжатие) */
+@keyframes targetHit {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 8px var(--red-main);
+    }
+    50% {
+        transform: scale(0.6);
+        box-shadow: 0 0 20px var(--red-bright);
+    }
+    100% {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+/* Пульсирующий свечение */
+@keyframes pulseGlow {
+    0%, 100% {
+        box-shadow: 0 0 8px rgba(200, 35, 35, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(230, 46, 46, 0.8);
+    }
+}
+
+/* Плавное появление блоков при скролле */
+@keyframes fadeSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================================
+   СТИЛИ ДЛЯ АРЕНЫ ЦЕЛЕЙ (aim-arena)
+   ============================================================ */
+.aim-arena {
+    width: 100%;
+    height: 220px;
+    background-color: var(--bg-main);
+    border: 2px solid var(--red-main);
+    border-radius: var(--border-radius);
+    position: relative;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+/* Подпись "ЦЕЛЬ" внутри арены */
+.aim-arena::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(200, 35, 35, 0.15) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+/* ============================================================
+   СТИЛИ ДЛЯ ЦЕЛИ (tactical-target)
+   ============================================================ */
+.tactical-target {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, var(--red-bright) 0%, var(--red-main) 70%, var(--red-dim) 100%);
+    border: 3px solid var(--bg-main);
+    cursor: crosshair;
+    /* Базовый эффект появления */
+    animation: targetSpawn 0.6s ease-out forwards;
+    /* Пульсирующее свечение при активном полигоне */
+    box-shadow: 0 0 8px rgba(200, 35, 35, 0.4);
+}
+
+/* Класс попадания — вспышка + исчезновение */
+.tactical-target.hit {
+    animation: targetHit 0.2s ease-out forwards;
+    box-shadow: 0 0 20px var(--red-bright);
+}
+
+/* Класс активности (пока полигон запущен) */
+.tactical-target.active {
+    animation: pulseGlow 1.5s ease-in-out infinite;
+}
+
+/* ============================================================
+   АНИМАЦИЯ ПОВТОРНОГО ПОЯТНОСТИ (scroll reveal)
+   ============================================================ */
+.tactical-box {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.tactical-box.revealed {
+    animation: fadeSlideUp 0.8s ease-out forwards;
+}
+
+/* ============================================================
+   СТИЛИ КНОПКИ И СЧЁТЧИКА
+   ============================================================ */
+.range-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.range-score {
+    font-size: 0.75rem;
+    color: var(--red-main);
+    font-weight: 700;
+}
+
+.score-flash {
+    animation: targetHit 0.2s ease-out;
+    background-color: rgba(200, 35, 35, 0.2);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
 .modal-top {
     display: flex;
     justify-content: space-between;

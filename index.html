@@ -14,6 +14,7 @@
         <div><span class="barcode"></span> TERMINAL // COD-ARCHIVE-01</div>
         <div>ДОСТУП: РАЗРЕШЕН // TASK FORCE 141</div>
         <div>STATUS: ONLINE <span class="barcode"></span></div>
+        <div><span id="cursor-coords">X: 000 Y: 000</span></div>
     </header>
 
     <nav class="main-nav">
@@ -54,6 +55,19 @@
                 <img src="img/cod-poster.png" alt="Simon Ghost Riley" class="hero-poster">
             </div>
         </div>
+    </section>
+
+    <section class="tactical-box">
+        <span class="box-label">ТРЕНАЖЕР // СИМУЛЯТОР СТРЕЛЬБЫ</span>
+        <h3 class="range-title">TACTICAL AIM TRAINER // ПОЛИГОН</h3>
+        <p class="range-hint">
+            Наведите прицел на цель и кликните, чтобы поразить её. Нажмите <strong>R</strong>, чтобы сбросить счёт.
+        </p>
+        <div class="range-controls">
+            <button id="start-range-btn" class="btn-tactical">ЗАПУСТИТЬ ПОЛИГОН</button>
+            <span class="range-score">ПОРАЖЕНО ЦЕЛЕЙ: <span id="target-score">0</span></span>
+        </div>
+        <div id="aim-arena" class="aim-arena"></div>
     </section>
 
     <div class="motto-bar">
@@ -146,5 +160,6 @@
 
 </div>
 
+<script src="index.js"></script>
 </body>
 </html>
