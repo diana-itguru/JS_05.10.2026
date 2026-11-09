@@ -108,6 +108,20 @@ body {
     background-color: var(--bg-card);
     padding: 20px;
     margin-bottom: 20px;
+    opacity: 1;
+    transform: none;
+}
+
+body.js-enabled .tactical-box {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+body.js-enabled .tactical-box.revealed {
+    opacity: 1;
+    transform: none;
+    animation: fadeSlideUp 0.8s ease-out forwards;
 }
 
 .box-label {
@@ -436,18 +450,6 @@ body {
     animation: pulseGlow 1.5s ease-in-out infinite;
 }
 
-/* ============================================================
-   АНИМАЦИЯ ПОВТОРНОГО ПОЯТНОСТИ (scroll reveal)
-   ============================================================ */
-.tactical-box {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-}
-
-.tactical-box.revealed {
-    animation: fadeSlideUp 0.8s ease-out forwards;
-}
 
 /* ============================================================
    СТИЛИ КНОПКИ И СЧЁТЧИКА
@@ -586,4 +588,23 @@ body {
 .detail-specs strong {
     color: var(--red-bright);
     font-weight: 700;
+}
+
+/* --- СЕКЦИЯ CRUD-ФОРМЫ (арсенал) --- */
+.crud-inputs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.crud-inputs-grid .tactical-input {
+    width: 100%;
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 768px) {
+    .crud-inputs-grid {
+        grid-template-columns: 1fr;
+    }
 }

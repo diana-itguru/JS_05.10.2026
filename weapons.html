@@ -6,6 +6,7 @@
     <title>CALL OF DUTY // АРСЕНАЛ И КАСТОМИЗАЦИЯ</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="weapons.css">
+    <link rel="stylesheet" href="community.css">
 </head>
 <body>
 
@@ -46,6 +47,24 @@
             <a href="#product-grid" class="link-badge">02. ПП И СНАЙПЕРСКИЕ</a>
             <a href="#gunsmith-system" class="link-badge">03. СИСТЕМА GUNSMITH</a>
         </div>
+    </section>
+
+    <section class="tactical-box" id="crud-form-section">
+        <span class="box-label" id="form-mode-label">УПРАВЛЕНИЕ АРСЕНАЛОМ // ДОБАВИТЬ ВООРУЖЕНИЕ</span>
+        <button type="button" id="resetStorageBtn" class="link-badge" style="background: transparent; cursor: pointer;">СБРОСИТЬ БАЗУ ПО УМОЛЧАНИЮ</button>
+        <form id="weaponForm" class="tactical-form">
+            <input type="hidden" id="weaponId">
+            <div class="crud-inputs-grid">
+                <input type="text" id="weaponName" class="tactical-input" placeholder="Название (например: M13B / Кобальт)" required>
+                <input type="number" id="weaponPrice" class="tactical-input" placeholder="Цена снаряжения CR (например: 3800)" required>
+                <input type="text" id="weaponImage" class="tactical-input" placeholder="Файл картинки (по умолчанию: weapon-m4.png)">
+                <input type="text" id="weaponCaliber" class="tactical-input" placeholder="Калибр (например: 5.56x45 ММ)">
+                <input type="text" id="weaponDamage" class="tactical-input" placeholder="Урон (например: 78)">
+            </div>
+            <textarea id="weaponDesc" class="tactical-textarea" placeholder="Тактическое описание оружия..." required></textarea>
+            <button type="submit" id="submitBtn" class="btn-tactical" style="cursor: pointer;">ДОБАВИТЬ В АРСЕНАЛ -></button>
+            <button type="button" id="cancelBtn" class="btn-tactical btn-outline" style="display: none; cursor: pointer;">ОТМЕНИТЬ</button>
+        </form>
     </section>
 
     <section id="product-grid" class="weapons-grid"></section>
