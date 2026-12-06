@@ -6,6 +6,7 @@
     <title>CALL OF DUTY // ТАКТИЧЕСКАЯ КАРТА WARZONE</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="warzone.css">
+    <link rel="stylesheet" href="community.css">
 </head>
 <body>
 
@@ -179,6 +180,32 @@
         </div>
     </section>
 
+    <section class="tactical-box" id="currency-converter">
+        <span class="box-label">ТАКТИЧЕСКИЙ ОБМЕННИК // IN-GAME CURRENCY CONVERTER</span>
+        <div class="crud-inputs-grid">
+            <div class="form-group">
+                <label for="cp">COD POINTS (CP)</label>
+                <input type="number" min="0" id="cp" class="tactical-input">
+            </div>
+            <div class="form-group">
+                <label for="wz_cash">WARZONE CASH ($)</label>
+                <input type="number" min="0" id="wz_cash" class="tactical-input">
+            </div>
+            <div class="form-group">
+                <label for="essence">ZOMBIES ESSENCE</label>
+                <input type="number" min="0" id="essence" class="tactical-input">
+            </div>
+            <div class="form-group">
+                <label for="tokens">BATTLE PASS TOKENS</label>
+                <input type="number" min="0" id="tokens" class="tactical-input">
+            </div>
+            <div class="form-group">
+                <label for="credits">ARMORY CREDITS (CR)</label>
+                <input type="number" min="0" id="credits" class="tactical-input">
+            </div>
+        </div>
+    </section>
+
     <footer class="site-footer">
         <div>OFFICIAL USE ONLY // УЧЕБНЫЙ ПРОЕКТ ПО HTML &amp; CSS</div>
         <div>CALL OF DUTY FAN ARCHIVE</div>
@@ -187,5 +214,6 @@
 
 </div>
 
+<script src="converter.js"></script>
 </body>
 </html>
