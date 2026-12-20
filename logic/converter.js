@@ -6,7 +6,7 @@ const credits = document.querySelector('#credits');
 
 function converter(element, type) {
   element.oninput = async () => {
-    const response = await fetch('converter.json');
+    const response = await fetch('../logic/converter.json');
     const data = await response.json();
     if (element.value === '') {
       cp.value = '';

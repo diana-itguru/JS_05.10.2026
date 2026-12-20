@@ -1,4 +1,4 @@
-const DATA_URL = 'weapons.json';
+const DATA_URL = '../logic/weapons.json';
 const STORAGE_KEY = 'cod_saved_weapons';
 
 let weaponsData = [];
@@ -33,7 +33,7 @@ function renderWeaponsList(products) {
         const imgBox = document.createElement('div');
         imgBox.className = 'weapon-img-box';
         const img = document.createElement('img');
-        img.src = 'img/weapons/' + weapon.image;
+        img.src = '../media/images/weapons/' + weapon.image;
         img.alt = weapon.name;
         imgBox.appendChild(img);
 
@@ -104,7 +104,7 @@ document.getElementById('weaponForm').addEventListener('submit', (e) => {
     const id = document.getElementById('weaponId').value;
     const name = document.getElementById('weaponName').value;
     const price = parseInt(document.getElementById('weaponPrice').value);
-    const image = document.getElementById('weaponImage').value || 'weapon-m4.png';
+    const image = document.getElementById('weaponImage').value || '../media/images/weapons/weapon-m4.png';
     const caliber = document.getElementById('weaponCaliber').value;
     const damage = document.getElementById('weaponDamage').value;
     const desc = document.getElementById('weaponDesc').value;
@@ -198,7 +198,7 @@ function showWeaponDetail(weaponId) {
     detailCard.innerHTML = '';
 
     const img = document.createElement('img');
-    img.src = weapon.image;
+    img.src = '../media/images/weapons/' + weapon.image;
     img.alt = weapon.name;
     img.className = 'detail-img';
     detailCard.appendChild(img);

@@ -539,7 +539,11 @@ body.js-enabled .tactical-box.revealed {
     display: none;
 }
 
-.modal-overlay:not(.hidden) {
+#detail-section.hidden {
+    display: none;
+}
+
+#detail-section:not(.hidden) {
     opacity: 1;
     pointer-events: auto;
     display: flex;
